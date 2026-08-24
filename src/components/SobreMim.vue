@@ -1,60 +1,17 @@
 <template>
-    <div>
-        <div class="row p-5 ml-5">
-            <div class="col text-white mt-5">
-                <img :src="caminhoDaImagem" class="img-fluid img-thumbnail img-small-and-round" alt="...">
-            </div>
-            <div class="col text-white mt-5">
-                <figure class="text-center">
-                    <blockquote class="blockquote">
-                        <p>...Every fortress falls It is not the end It ain't if you fall But how you rise that says Who you
-                            really are...</p>
-                    </blockquote>
-                    <figcaption class="blockquote-footer text-dark">
-                        Joshua Homme <cite title="Source Title"> in Fortress</cite>
-                    </figcaption>
-                </figure>
-            </div>
-        </div>
-        <div class="row  p-5 ml-5">
-            <div class="col text-white">
-                <h4 id="sobre-mim" class="pb-3 fs-1">Olá, eu sou Renan Jansen!</h4>
-                <p class="fs-1">Engenheiro de Software, Desenvolvedor fullstack, e
-                    apaixonado por tecnologia.</p>
-                <p class="fs-1">Descobri na pandemia de 2019/2021 um mundo totalmente novo, repleto de
-                    oportunidades e desafios, <i>"tô codando"</i> desde então.</p>
-                <p class="fs-1"> Atuo como desenvolvedor fullstack na empresa DBSeller Sitemas Integrados desde dezembro de
-                    2022.</p>
-
-            </div>
-        </div>
-
-    </div>
+  <div class="conteiner-fluid text-center sobre-mim-premium mb-0">
+    <img :src="perfil" class="border rounded-circle img-fluid border-dark border-5" alt="Foto de perfil de Renan Jansen"/>
+    <h1 id="sobre-mim" class="pb-3 pt-4 fs-1">Olá, eu sou Renan Jansen</h1>
+    <p class="cargo">Desenvolvedor Back-end PHP / Laravel (com Vue.js)</p>
+    <p class="localizacao">Rio de Janeiro, RJ</p>
+    <p>Desenvolvedor Back-end com experiência consistente em PHP e Laravel, atuando na manutenção, refatoração e evolução de sistemas de informação em produção. Especialista na aplicação de boas práticas de arquitetura de software (SOLID, Padrões de Projeto, Clean Architecture), alcançando redução de ~30% no tempo de correção de bugs.</p>
+    <p>Domínio avançado de Eloquent ORM, Migrations, Middlewares, Autenticação JWT e construção de APIs RESTful. Experiência na integração de back-end Laravel com front-end reativo em Vue.js. Formação robusta com Pós-graduação em Engenharia de Software e em Administração de Banco de Dados, aliando visão arquitetural a alto desempenho em persistência de dados.</p>
+  </div>
 </template>
 
-<script>
-export default {
-    name: 'SobreMim',
-    components: {
-    },
-    props: {
-        imagem: String,
-    },
-    data() {
-        return {
-            caminhoDaImagem: '/imagens/P_20191231_180445~2.jpg', // Defina o caminho da imagem
-        };
-    },
-}
+<script setup>
+import perfil from '../assets/img/perfil.jpg'
 </script>
 
-
 <style scoped>
-.img-small-and-round {
-    max-width: 100px;
-    height: auto;
-    border-radius: 50%;
-    /* Isso torna a imagem redonda */
-}
 </style>
-

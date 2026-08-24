@@ -13,6 +13,12 @@ import 'bootstrap/dist/css/bootstrap.min.css'
 import 'bootstrap-icons/bootstrap-icons.svg'
 import 'bootstrap-icons/font/bootstrap-icons.css'
 
+// Tema premium roxo (portado del proyecto React original)
+import './assets/styles/premium.css'
+
+// Footer centralizado y organizado
+import './assets/styles/footer.css'
+
 
 
 

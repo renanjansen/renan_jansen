@@ -1,28 +1,26 @@
 <script setup>
-import { RouterLink, RouterView } from 'vue-router'
 import Menu from './components/Menu.vue'
+import SobreMim from './components/SobreMim.vue'
+import Habilidades from './components/Habilidades.vue'
+import Experiencia from './components/Experiencia.vue'
+import Graduacoes from './components/Graduacoes.vue'
+import Certificacoes from './components/Certificacoes.vue'
+import Artigos from './components/Artigos.vue'
 import Footer from './components/Footer.vue'
-import SobreMim from './components/SobreMim.vue';
-import Carrossel from './components/Carrossel.vue'
-
-
-
 </script>
 
 <template>
-
+  <div>
     <Menu />
     <SobreMim />
-    <Carrossel />
+    <Habilidades />
+    <Experiencia />
+    <Graduacoes />
+    <Certificacoes />
+    <Artigos />
     <Footer />
-
-
-
+  </div>
 </template>
-<script>
-
-</script>
 
 <style scoped>
-
 </style>
