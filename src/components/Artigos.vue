@@ -54,6 +54,18 @@ const artigos = [
     resumo: "Uma reflexão sobre a relação entre programação, música e harmonia no desenvolvimento de software.",
     data: "2025",
     link: "https://www.linkedin.com/pulse/o-c%C3%B3digo-da-harmonia-por-que-tantos-programadores-tamb%C3%A9m-renan-jansen-tqejf/"
+  },
+  {
+    titulo: "De Planilhas a uma Rotina 100% Automatizada: Evolução do Ajuste",
+    resumo: "Como evoluímos de planilhas manuais para uma rotina 100% automatizada de ajuste, ganhando eficiência e redução de erros operacionais.",
+    data: "2025",
+    link: "https://www.linkedin.com/pulse/de-planilhas-uma-rotina-100-automatizada-evolu%C3%A7%C3%A3o-do-ajuste-jansen-b8huf/"
+  },
+  {
+    titulo: "Centralização de Retenções na EFD REINF Como Orientada",
+    resumo: "Abordagem sobre a centralização de retenções na EFD REINF, com foco em orientação e conformidade fiscal.",
+    data: "2025",
+    link: "https://www.linkedin.com/pulse/centraliza%C3%A7%C3%A3o-de-reten%C3%A7%C3%B5es-na-efd-reinf-como-orientada-renan-jansen-6qyif/"
   }
 ]
 </script>

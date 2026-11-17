@@ -5,7 +5,7 @@
       Certificações
     </h1>
     <p class="text-center subtitulo mb-4">
-      Veja todas as minhas certificações no{" "}
+      Veja todas as minhas certificações no
       <a href="https://www.linkedin.com/in/renan-jansen-760808191" target="_blank" rel="noopener noreferrer">
         LinkedIn
       </a>
