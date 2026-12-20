@@ -1,29 +1,18 @@
-# renan_jansen
+# Portfólio — Renan Jansen
 
-This template should help get you started developing with Vue 3 in Vite.
+Portfólio pessoal de Renan Jansen Lopes de Faria, desenvolvedor Back-end PHP/Laravel com 5 anos de experiência em sistemas financeiro/contábeis, ERP e GovTech.
 
-## Recommended IDE Setup
+🔗 Ao vivo: https://renanjansen.netlify.app
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin).
+## Stack
+Vue 3 · Vite
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vitejs.dev/config/).
-
-## Project Setup
-
-```sh
+## Como rodar localmente
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+## Destaque
+- Vitrine do meu projeto principal (SaaS multi-tenant de auditoria contábil): https://github.com/renanjansen/ranking-siconfi-showcase
+- LinkedIn: https://www.linkedin.com/in/renan-jansen-760808191
